@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Question27 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub - Student Learning Resources</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Question1 -->
+    <header>
+        <h1>StudyHub</h1>
+        <p>Your place for learning resources, courses, and study materials.</p>
+    </header>
+
+    <!-- Question2 -->
+    <!-- Question8 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <nav>
+        <label for="nav-toggle" class="nav-icon" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li>
+                <a href="#courses">Courses</a>
+                <ul class="dropdown">
+                    <li><a href="#html-basics">HTML Basics</a></li>
+                    <li><a href="#css-layout">CSS Layout</a></li>
+                    <li><a href="#study-skills">Study Skills</a></li>
+                </ul>
+            </li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#announcements">Announcements</a></li>
+        </ul>
+    </nav>
+
+    <!-- Question6 -->
+    <div class="layout">
+        <!-- Question3 -->
+        <main>
+            <!-- Question7 -->
+            <!-- Question9 -->
+            <section id="home">
+                <h2>Welcome to StudyHub</h2>
+                <p>StudyHub brings together free learning materials, short courses, and practical tutorials in one simple place. Whether you are revising for an exam or learning a new skill, you can start here and follow the links to go deeper.</p>
+                <p>On this site you will find:</p>
+                <!-- Question10 -->
+                <ul>
+                    <li>Short courses in web development and computer fundamentals</li>
+                    <li>Downloadable study notes and revision checklists</li>
+                    <li>Video and audio materials for visual and auditory learners</li>
+                    <li>Weekly announcements about new resources</li>
+                </ul>
+            </section>
+
+            <!-- Question12 -->
+            <section id="courses">
+                <h2>Featured Courses</h2>
+                <p>Each course card below includes a short description and a link to a trusted external tutorial.</p>
+                <div class="cards">
+                    <article class="card highlight" id="html-basics">
+                        <!-- Question13 -->
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800" alt="Students attending a lesson in a classroom">
+                        <h3>HTML Basics</h3>
+                        <p>Learn the building blocks of web pages: elements, attributes, headings, links, images, and lists. This is the recommended starting point for beginners.</p>
+                        <div class="button-row">
+                            <!-- Question11 -->
+                            <a class="button" href="https://www.w3schools.com/html/" target="_blank" rel="noopener">Start HTML tutorial</a>
+                            <a class="button" href="#resources">See study notes</a>
+                        </div>
+                    </article>
+
+                    <article class="card" id="css-layout">
+                        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=800" alt="Students studying together around a table">
+                        <h3>CSS Layout</h3>
+                        <p>Understand Flexbox and Grid so you can place content exactly where you want it on any screen size.</p>
+                        <div class="button-row">
+                            <a class="button" href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank" rel="noopener">Learn Flexbox</a>
+                        </div>
+                    </article>
+
+                    <article class="card" id="study-skills">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800" alt="Open notebook with handwritten study notes and a pen">
+                        <h3>Study Skills</h3>
+                        <p>Plan your revision, take useful notes, and use short practice sessions to remember more.</p>
+                        <div class="button-row">
+                            <a class="button" href="#resources">Read the checklist</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800" alt="Textbooks and notebooks stacked on a desk">
+                        <h3>Web Accessibility</h3>
+                        <p>Make pages usable for everyone with semantic HTML, clear headings, and meaningful image descriptions.</p>
+                        <div class="button-row">
+                            <a class="button" href="https://www.w3schools.com/html/html5_semantic_elements.asp" target="_blank" rel="noopener">Read the guide</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="resources">
+                <h2>Study Resources</h2>
+                <p>Use this checklist when you revise. Work through the steps in order.</p>
+                <ol>
+                    <li>Read the lesson notes for the topic.</li>
+                    <li>Watch the short video in the multimedia section.</li>
+                    <li>Practise by writing a small example yourself.</li>
+                    <li>Check your work against the list below.</li>
+                </ol>
+                <p>Quick revision checklist:</p>
+                <ul>
+                    <li>Use headings in the correct order.</li>
+                    <li>Give every image a useful alt text.</li>
+                    <li>Test your page on a phone and a laptop.</li>
+                    <li>Check that all links open correctly.</li>
+                </ul>
+                <div class="button-row">
+                    <a class="button" href="https://www.w3schools.com/html/" target="_blank" rel="noopener">HTML reference</a>
+                    <a class="button" href="https://www.w3schools.com/css/" target="_blank" rel="noopener">CSS reference</a>
+                </div>
+            </section>
+
+            <!-- Question17 -->
+            <section id="multimedia">
+                <h2>Multimedia Learning</h2>
+                <p>This section demonstrates how images, captions, video, and audio can support learning. The video is a practice file from the W3Schools HTML tutorial; the kitten meow is a public-domain sound from Wikimedia Commons.</p>
+
+                <!-- Question14 -->
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800" alt="Rows of books on library shelves">
+                    <figcaption>The library is a good starting point when researching a new topic.</figcaption>
+                </figure>
+
+                <div class="media-block">
+                    <h3>Video Tutorial Sample</h3>
+                    <!-- Question15 -->
+                    <video controls>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        Your browser does not support the video element.
+                    </video>
+                </div>
+
+                <div class="media-block">
+                    <h3>Kitten Meow Sample</h3>
+                    <!-- Question16 -->
+                    <audio controls>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Meow_of_a_pleading_cat.oga" type="audio/ogg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </section>
+
+            <section id="announcements">
+                <h2>Announcements</h2>
+                <article>
+                    <h3>New resources added this week</h3>
+                    <p>Three new practice exercises are now available in the Study Resources section. Start with the revision checklist and then try the examples on your own.</p>
+                </article>
+                <article>
+                    <h3>Reminder: test on a small screen</h3>
+                    <p>Always check your work on a phone-sized window. The layout changes so the sidebar moves below the main content and the cards stack in one column.</p>
+                </article>
+            </section>
+        </main>
+
+        <!-- Question4 -->
+        <aside>
+            <h2>Quick Information</h2>
+            <p>Useful links and dates for this week.</p>
+            <ul>
+                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">HTML tutorial</a></li>
+                <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">CSS tutorial</a></li>
+                <li><a href="#courses">Browse the courses</a></li>
+                <li><a href="#multimedia">Open multimedia</a></li>
+            </ul>
+            <div class="notice">
+                <strong>Study tip:</strong> short, regular practice sessions work better than one long session.
+            </div>
+        </aside>
+    </div>
+
+    <!-- Question5 -->
+    <footer>
+        <p>&copy; 2026 StudyHub. All rights reserved.</p>
+        <p>Contact: <a href="mailto:studyhub@example.com">studyhub@example.com</a> | <a href="#home">Back to top</a></p>
+    </footer>
+</body>
+</html>
